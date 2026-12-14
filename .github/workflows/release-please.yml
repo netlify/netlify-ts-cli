@@ -33,7 +33,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read # needed by actions/checkout
-      id-token: write # needed by npm publish --provenance
+      id-token: write # needed by npm publish (trusted publishing)
     needs: create-release
     if: ${{ needs.create-release.outputs.release_created }}
     steps:
@@ -57,6 +57,4 @@ jobs:
         run: npm run build
 
       - name: Publish netlify-cli package
-        run: npm publish --provenance
-        env:
-          NODE_AUTH_TOKEN: ${{secrets.NPM_TOKEN}}
+        run: npm publish
