@@ -8,8 +8,7 @@
     "build": "tsc",
     "dev": "tsc --watch",
     "start": "node dist/index.js",
-    "check-outdated": "node scripts/check-outdated-packages.js",
-    "update-packages": "node scripts/check-outdated-packages.js --update"
+    "knip": "knip"
   },
   "repository": {
     "type": "git",
@@ -25,7 +24,7 @@
   "publishConfig": {
     "access": "public"
   },
-  "packageManager": "npm@10.9.2",
+  "packageManager": "npm@12.2.3+sha512.a2f98d4517bbe89bdca7513a88e78f43a1fd66be1730eaea81f69e18d86d46f3f75d29762e8fdaf42d4de7f8d194b2ebb2a09e9bfa268067591e96796baca7d5",
   "dependencies": {
     "chalk": "^5.4.1",
     "commander": "^13.1.0",
@@ -34,7 +33,7 @@
   "devDependencies": {
     "@types/node": "^22.13.4",
     "@types/validate-npm-package-name": "^4.0.2",
-    "semver": "^7.6.3",
+    "knip": "^6.55.0",
     "typescript": "^5.6.3"
   }
 }

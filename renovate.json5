@@ -1,0 +1,6 @@
+{
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+  extends: ['github>netlify/renovate-config:esm', 'helpers:pinGitHubActionDigests'],
+  dependencyDashboard: true,
+  semanticCommits: 'enabled',
+}
