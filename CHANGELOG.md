@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/netlify/netlify-ts-cli/compare/v1.2.0...v1.2.1) (2026-12-14)
+
+
+### Bug Fixes
+
+* pin actions, trusted publishing, knip ([#18](https://github.com/netlify/netlify-ts-cli/issues/18)) ([0419e1d](https://github.com/netlify/netlify-ts-cli/commit/0419e1d317e9e295786a1c47c6f5dd08b973ce27))
+
 ## [1.2.0](https://github.com/netlify/netlify-ts-cli/compare/v1.1.1...v1.2.0) (2026-05-13)
 
 
