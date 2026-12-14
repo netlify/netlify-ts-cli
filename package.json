@@ -8,8 +8,7 @@
     "build": "tsc",
     "dev": "tsc --watch",
     "start": "node dist/index.js",
-    "check-outdated": "node scripts/check-outdated-packages.js",
-    "update-packages": "node scripts/check-outdated-packages.js --update"
+    "knip": "knip"
   },
   "repository": {
     "type": "git",
@@ -34,7 +33,7 @@
   "devDependencies": {
     "@types/node": "^22.13.4",
     "@types/validate-npm-package-name": "^4.0.2",
-    "semver": "^7.6.3",
+    "knip": "^6.55.0",
     "typescript": "^5.6.3"
   }
 }
